@@ -1,0 +1,6 @@
+@BajajElectricals_HostAddress = http://localhost:5029
+
+GET {{BajajElectricals_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
